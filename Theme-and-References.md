@@ -1,1 +1,1 @@
-TODOS: pics and sum 
+TODOS: pics and summary
