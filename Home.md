@@ -1,0 +1,2 @@
+Welcome to the QuakeSinglePlayerMap wiki!
+TODOS: nice wiki page banner
