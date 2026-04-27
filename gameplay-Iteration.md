@@ -1,1 +1,1 @@
-# CHanges since playtest 1
+# Changes since playtest 1
