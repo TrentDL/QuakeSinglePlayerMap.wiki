@@ -1,6 +1,6 @@
 ## Changes since playtest 1
 
-Here I reviewed the playtests from 4.27.26 on digital voice device to create a new iteration based on what I heard from players and based on my design goals.
+Here I reviewed the playtests from 4.27.26 on digital voice device and Microsoft Forms surveys to gather data that helps learn what worked and what did not. Then I create a new iteration based on what I heard from that feedback and based on my design goals.
 
 TODOS: new video with a thumbnail image sharing what I am most proud of in this map iteration. 
 
