@@ -7,7 +7,7 @@ TODOS: video with a thumbnail image
 
 During the 2nd iteration of PurpleZelda I was trying trying to add trains and actual encounters and combat to the different rooms.
 
-I noticed in earlier playtests players where failing to understand the premise of the big door room and how it was a sequence of trials.
+I noticed in earlier playtests players where failing to understand the premise of the Crystal Puzzle Room and how it was a sequence of trials.
 A issue I quickly ran into though was Quake's limitations. Even though I was mapping the much more modern Ironwail Quake engine. Sometimes the player would spawn in the sky. Other times the wrong door would open after collecting a key linked to a different door. There was a lot of trial and error.
 I later began to realize I had to cut down the scope. The point was not to make the level big. it was supposed to logically make sense to the player and be fun.
 
