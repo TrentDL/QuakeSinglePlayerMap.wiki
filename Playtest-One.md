@@ -2,7 +2,14 @@ Here is a summary of the responses I received from playtests to help give me an 
 
 ## Test 1 4.20.26
 
-<img width="1406" alt="image" src="https://github.com/user-attachments/assets/61a6350e-314f-4483-b93c-9cedb0c90853" />
+## Iteration ideas
+
+* The puzzle room was unfinished
+
+[Iteration ideas](https://github.com/TrentDL/QuakeSinglePlayerMap/wiki/Playtest-Two#iteration-ideas)
 
 <img width="1219"  alt="image" src="https://github.com/user-attachments/assets/f9e95891-539d-4e23-a4fb-c86beab6da19" />
 
+## Iteration ideas
+
+* I should focus on finishing the blockout before lighting.
