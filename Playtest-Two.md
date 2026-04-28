@@ -8,11 +8,16 @@ I had more than three people playtest my map but it seems a a few of them filled
 
 * the prototype colors used for the portals are confusing players.
 * Some players were jumping into the pit before the first staircase.
+* I need to edit the teleporters position in the third puzzle room as players could not complete the puzzle.
+
 
 ## Iteration ideas
-* I could expand the pit
+* I could try making every pit 120 units big in width since the previous size may be too small and allowed players to 
+sequence break the level.
 
 <img width="910" alt="Screenshot 2026-04-27 193510" src="https://github.com/user-attachments/assets/4c7751a9-cd9c-4b48-8a9f-2feee5117009" />
 
 ## Iteration ideas
 * I just need to fix the door trains as intended.
+* I need to use buttons to trigger events. 
+
