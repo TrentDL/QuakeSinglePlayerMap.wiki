@@ -11,13 +11,11 @@ TODOS:
 
 <img width="951" alt="Screenshot 2026-04-27 193458" src="https://github.com/user-attachments/assets/5d0a3e4c-1321-4343-a5d8-9a024e52e86a" />
 
-* Add a Key takeaways subheading. List them out with bullets. You can list good and bad things!
+* Some players were jumping into the pit before the first staircase.
 
 ## Iteration ideas
 
 <img width="910" alt="Screenshot 2026-04-27 193510" src="https://github.com/user-attachments/assets/4c7751a9-cd9c-4b48-8a9f-2feee5117009" />
-
-* Add a Key takeaways subheading. List them out with bullets. You can list good and bad things!
 
 ## Iteration ideas
 
