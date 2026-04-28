@@ -1,4 +1,4 @@
-TODOS:sum of feedback
+TODOS: summary of feedback
 
 Test 1 4.20.26
 
