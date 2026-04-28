@@ -7,6 +7,7 @@ TODOS:
 * Add some general text explaining that you are playtesting to illuminate where to iterate and using a feedback form to gauge progress.
 
 <img width="951" alt="Screenshot 2026-04-27 193458" src="https://github.com/user-attachments/assets/5d0a3e4c-1321-4343-a5d8-9a024e52e86a" />
+
 * the prototype colors used for the portals are confusing players.
 * Some players were jumping into the pit before the first staircase.
 
