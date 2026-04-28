@@ -2,7 +2,7 @@
 
 Here I reviewed the playtests from 4.27.26 on digital voice device to create a new iteration based on what I heard from players and based on my design goals.
 
-TODOS: video with a thumbnail image 
+TODOS: new video with a thumbnail image sharing what I am most proud of in this map iteration. 
 
 
 During the 2nd iteration of PurpleZelda I was trying trying to add trains and actual encounters and combat to the different rooms.
