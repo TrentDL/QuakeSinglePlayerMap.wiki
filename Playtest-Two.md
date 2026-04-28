@@ -2,6 +2,8 @@ TODOS: summary of feedback
 
 ## Test 1 4.27.26
 
-<img width="1406" alt="image" src="https://github.com/user-attachments/assets/61a6350e-314f-4483-b93c-9cedb0c90853" />
+I had more than three people playtest my map but it seems a a few of them did not leave feedback. Which is a shame.
 
-<img width="1219"  alt="image" src="https://github.com/user-attachments/assets/f9e95891-539d-4e23-a4fb-c86beab6da19" />
+<img width="951" alt="Screenshot 2026-04-27 193458" src="https://github.com/user-attachments/assets/5d0a3e4c-1321-4343-a5d8-9a024e52e86a" />
+
+<img width="910" alt="Screenshot 2026-04-27 193510" src="https://github.com/user-attachments/assets/4c7751a9-cd9c-4b48-8a9f-2feee5117009" />
