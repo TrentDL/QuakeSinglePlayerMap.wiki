@@ -14,6 +14,11 @@ I later began to realize I had to cut down the scope. The point was not to make 
 * Add a related screenshot or two with text explaining the image's context.
 
 ## Changes since playtest 2
+
+* The 3rd challenge room gave me a lot of trouble, and all the work I put into it went (mostly) to waste when testers would just fall to their deaths before they could begin. So adjusted the platform and teleport destination. Now you can begin the train challenge properly.
+
+* Added a end of level message, mainly to let testers know that their is nothing left to play in the level without me watching them.
+
 <!-- TODOS:
 Based on your playtesting experience, iterate on your map.
 Update your "Gameplay and Iteration" page on your repo (this should exist from the last assignment). Add a brief section explaining how you changed the map since the previous version. Mention how you responded to feedback from playtesting.
