@@ -13,6 +13,7 @@ I later began to realize I had to cut down the scope. The point was not to make 
 
 * Add a related screenshot or two with text explaining the image's context.
 
+## Changes since playtest 2
 <!-- Based on your playtesting experience, iterate on your map.
 Update your "Gameplay and Iteration" page on your repo (this should exist from the last assignment). Add a brief section explaining how you changed the map since the previous version. Mention how you responded to feedback from playtesting.
 Give a 1-3 specific examples with before and after screenshots and clear text explanations of what we are looking at. Draw on the screenshots to highlight the changes. You can load up your old .bsp file (see the week 13 map dump!) if you need to get an old version screenshot, or you can download an old version of your .map file from GitHub!
